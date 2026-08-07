@@ -1,2 +1,1 @@
-# arduino-led-joystick
-code to make led light up depending on the direction of the joystick
+i made this a while ago and on the else statement in the main loop function, i'm not sure how necessary is the digitalWrite(ledPin1, LOW); is cause in the very next line i turn off all the light if the joystick isn't left, right, up, or down.
